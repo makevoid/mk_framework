@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/readme-banner-dark-1280x320.png">
+    <img src=".github/assets/readme-banner-light-1280x320.png" alt="MK Framework" width="100%">
+  </picture>
+</p>
+<p align="center"><b>Small, fast Ruby JSON APIs on Roda + Sequel</b></p>
+
 # MK Framework
 
 Latest release: [0.2.5 on RubyGems](https://rubygems.org/gems/mk_framework/versions/0.2.5).
